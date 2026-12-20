@@ -1,0 +1,25 @@
+{
+  "family_id": "family_demo_001",
+  "synthetic": true,
+  "members": [
+    {
+      "id": "demo_aarav",
+      "name": "Aarav Sharma",
+      "role": "primary",
+      "lang": "en"
+    },
+    {
+      "id": "demo_meera",
+      "name": "Meera Sharma",
+      "role": "spouse",
+      "lang": "hi"
+    }
+  ],
+  "joint_accounts": [
+    {
+      "institution": "HDFC Bank",
+      "last4": "5202",
+      "account_type": "savings"
+    }
+  ]
+}

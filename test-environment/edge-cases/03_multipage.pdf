@@ -1,0 +1,72 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [ 4 0 R 6 0 R 8 0 R ] /Count 3 >>
+endobj
+3 0 obj
+<< /Length 101 >>
+stream
+BT
+/F1 10 Tf
+14 TL
+40 770 Td
+(Page 1 content) Tj T*
+(--- Page 1 of 3 | SYNTHETIC TEST DATA ---) Tj
+ET
+endstream
+endobj
+4 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 1 0 R >> >> /Contents 3 0 R >>
+endobj
+5 0 obj
+<< /Length 101 >>
+stream
+BT
+/F1 10 Tf
+14 TL
+40 770 Td
+(Page 2 content) Tj T*
+(--- Page 2 of 3 | SYNTHETIC TEST DATA ---) Tj
+ET
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 1 0 R >> >> /Contents 5 0 R >>
+endobj
+7 0 obj
+<< /Length 101 >>
+stream
+BT
+/F1 10 Tf
+14 TL
+40 770 Td
+(Page 3 content) Tj T*
+(--- Page 3 of 3 | SYNTHETIC TEST DATA ---) Tj
+ET
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 1 0 R >> >> /Contents 7 0 R >>
+endobj
+9 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+xref
+0 10
+0000000000 65535 f 
+0000000009 00000 n 
+0000000079 00000 n 
+0000000150 00000 n 
+0000000302 00000 n 
+0000000428 00000 n 
+0000000580 00000 n 
+0000000706 00000 n 
+0000000858 00000 n 
+0000000984 00000 n 
+trailer
+<< /Size 10 /Root 9 0 R >>
+startxref
+1033
+%%EOF

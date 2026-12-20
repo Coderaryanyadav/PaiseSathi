@@ -1,0 +1,3 @@
+17457a2bb0a4c45dc91b4e76ff849a4184046c33945ef5d3c0af5e8003cfcc18  dist-releases/Paisa-Saathi-0.1.0-arm64.dmg
+529e3c643121800684320124c24e5d9aa54703d9615660230a70fc94b4f5d035  dist-releases/Paisa-Saathi-0.1.0-release.apk
+e19b15f45a8527b2653dae175a21f2d4cd5c5694775b8e992880e30e54071ec3  dist-releases/Paisa-Saathi-0.1.0-unsigned.ipa

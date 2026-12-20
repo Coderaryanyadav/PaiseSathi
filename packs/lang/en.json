@@ -1,0 +1,32 @@
+{
+  "code": "en",
+  "display_name": "English",
+  "strings": {
+    "app_name": "Paisa Saathi",
+    "privacy_badge": "Your data stays on this device",
+    "nav_home": "Home",
+    "nav_my_money": "My Money",
+    "nav_calendar": "Calendar",
+    "nav_reports": "Reports",
+    "nav_settings": "Settings",
+    "action_add_documents": "Add Documents",
+    "action_ask": "Ask Paisa Saathi",
+    "action_lock": "Lock App",
+    "action_unlock": "Unlock",
+    "empty_home_title": "My Money Today",
+    "empty_home_subtitle": "No bank statements added yet. Click \"Add Documents\" to add your CSV, PDF, or Excel statement and see your balance, spending, and upcoming payments here.",
+    "empty_money_subtitle": "No accounts added yet. Add a bank statement to see your accounts here.",
+    "empty_calendar_subtitle": "No upcoming payments or reminders yet. Add a reminder above to keep track of bills and dates.",
+    "empty_reports_subtitle": "No monthly summary yet. Once you add statements, your plain-language money summary will appear here.",
+    "settings_language": "Language",
+    "settings_text_size": "Text Size",
+    "settings_view_mode": "View Mode",
+    "view_simple": "Simple View",
+    "view_detailed": "Detailed View",
+    "text_normal": "Normal",
+    "text_large": "Large",
+    "text_extra_large": "Extra Large",
+    "lock_title": "Paisa Saathi is Locked",
+    "lock_prompt": "Enter your PIN to open your records on this device."
+  }
+}

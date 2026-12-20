@@ -1,0 +1,31 @@
+# Rust / Cargo
+/target
+apps/desktop/src-tauri/target
+
+# Node / Frontend
+node_modules
+apps/desktop/node_modules
+apps/desktop/dist
+
+# Build & release artifacts
+/dist-releases/*.dmg
+/dist-releases/*.exe
+/dist-releases/*.apk
+/dist-releases/*.ipa
+/dist-releases/*.zip
+
+# Local runtime & demo data
+.paisa-saathi-demo
+.ps-runtime
+*.db
+*.psbackup
+keystore.json
+
+# Mobile build artifacts
+apps/mobile/build
+apps/mobile/.dart_tool
+apps/mobile/ios/Pods
+
+# OS & editor files
+.DS_Store
+*.swp

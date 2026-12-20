@@ -1,0 +1,32 @@
+{
+  "code": "mr",
+  "display_name": "मराठी",
+  "strings": {
+    "app_name": "पैसा साथी",
+    "privacy_badge": "तुमचा डेटा याच डिव्हाइसवर राहतो",
+    "nav_home": "होम",
+    "nav_my_money": "माझे पैसे",
+    "nav_calendar": "कॅलेंडर",
+    "nav_reports": "अहवाल",
+    "nav_settings": "सेटिंग्ज",
+    "action_add_documents": "कागदपत्रे जोडा",
+    "action_ask": "पैसा साथीला विचारा",
+    "action_lock": "ॲप लॉक करा",
+    "action_unlock": "उघडा",
+    "empty_home_title": "आज माझे पैसे",
+    "empty_home_subtitle": "अद्याप कोणतेही स्टेटमेंट जोडलेले नाही. स्टेटमेंट जोडल्यावर तुमचे ताजे नोंदवलेले आकडे येथे दिसतील.",
+    "empty_money_subtitle": "अद्याप कोणतेही खाते नोंदवलेले नाही.",
+    "empty_calendar_subtitle": "अद्याप कोणतेही येणारे रिमाइंडर नाहीत.",
+    "empty_reports_subtitle": "अद्याप कोणताही अहवाल तयार नाही.",
+    "settings_language": "भाषा",
+    "settings_text_size": "अक्षरांचा आकार",
+    "settings_view_mode": "दृश्य मोड",
+    "view_simple": "सोपा मोड",
+    "view_detailed": "सविस्तर मोड",
+    "text_normal": "सामान्य",
+    "text_large": "मोठा",
+    "text_extra_large": "खूप मोठा",
+    "lock_title": "पैसा साथी लॉक आहे",
+    "lock_prompt": "या डिव्हाइसवरील नोंदी उघडण्यासाठी तुमचा पिन टाका."
+  }
+}

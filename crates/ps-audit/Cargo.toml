@@ -1,0 +1,10 @@
+[package]
+name = "ps-audit"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+ps-domain = { path = "../ps-domain" }
+ps-storage = { path = "../ps-storage" }
+thiserror = { workspace = true }

@@ -1,0 +1,16 @@
+"Axis Bank - Synthetic Statement (Meera Sharma, ****7404)"
+Date,Description,Ref No,Amount,Dr/Cr,Balance
+01/04/2025,Opening Balance,,,,40000.00
+25/04/2025,Credit Card Auto-Pay,CCB202504,4500.00,Dr,35500.00
+25/05/2025,Credit Card Auto-Pay,CCB202505,4500.00,Dr,31000.00
+25/06/2025,Credit Card Auto-Pay,CCB202506,4500.00,Dr,26500.00
+25/07/2025,Credit Card Auto-Pay,CCB202507,4500.00,Dr,22000.00
+25/08/2025,Credit Card Auto-Pay,CCB202508,4500.00,Dr,17500.00
+25/09/2025,Credit Card Auto-Pay,CCB202509,4500.00,Dr,13000.00
+25/10/2025,Credit Card Auto-Pay,CCB202510,4500.00,Dr,8500.00
+25/11/2025,Credit Card Auto-Pay,CCB202511,4500.00,Dr,4000.00
+25/12/2025,Credit Card Auto-Pay,CCB202512,4500.00,Dr,-500.00
+25/01/2026,Credit Card Auto-Pay,CCB202601,4500.00,Dr,-5000.00
+25/02/2026,Credit Card Auto-Pay,CCB202602,4500.00,Dr,-9500.00
+25/03/2026,Credit Card Auto-Pay,CCB202603,4500.00,Dr,-14000.00
+31/03/2026,Closing Balance,,,,-14000.00

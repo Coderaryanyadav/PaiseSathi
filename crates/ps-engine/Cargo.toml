@@ -1,0 +1,28 @@
+[package]
+name = "ps-engine"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+chrono = { workspace = true }
+ps-audit = { path = "../ps-audit" }
+ps-calc = { path = "../ps-calc" }
+ps-domain = { path = "../ps-domain" }
+ps-extract = { path = "../ps-extract" }
+ps-family = { path = "../ps-family" }
+ps-ingest = { path = "../ps-ingest" }
+ps-query = { path = "../ps-query" }
+ps-rules = { path = "../ps-rules" }
+ps-security = { path = "../ps-security" }
+ps-storage = { path = "../ps-storage" }
+serde = { workspace = true }
+serde_json = { workspace = true }
+sha2 = { workspace = true }
+hex = { workspace = true }
+thiserror = { workspace = true }
+uuid = { workspace = true }
+
+[dev-dependencies]
+ps-reconcile = { path = "../ps-reconcile" }
+tempfile = { workspace = true }

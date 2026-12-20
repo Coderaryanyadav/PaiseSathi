@@ -1,0 +1,1 @@
+{"default":{"identifier":"default","description":"Least-privilege capabilities for Paisa Saathi desktop. Zero filesystem, shell, HTTP, or external URL permissions.","local":true,"windows":["main"],"permissions":["core:default"]}}

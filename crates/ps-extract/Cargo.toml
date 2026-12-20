@@ -1,0 +1,24 @@
+[package]
+name = "ps-extract"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+calamine = { workspace = true }
+chrono = { workspace = true }
+csv = { workspace = true }
+lopdf = { workspace = true }
+ps-domain = { path = "../ps-domain" }
+ps-security = { path = "../ps-security" }
+rust_decimal = { workspace = true }
+serde = { workspace = true }
+thiserror = { workspace = true }
+
+[dev-dependencies]
+tempfile = { workspace = true }
+
+[dependencies.zip]
+version = "9"
+default-features = false
+features = ["deflate"]

@@ -1,0 +1,104 @@
+{
+  "schema_version": 1,
+  "synthetic": true,
+  "computed_by": "scripts/generate-demo-fixtures.py (independent integer paise)",
+  "family_id": "family_demo_001",
+  "period": "FY 2025-26 (2025-04-01 to 2026-03-31)",
+  "opening_balances_paise": {
+    "sbi_4101": 15000000,
+    "hdfc_5202": 9500000,
+    "icici_6303": 6000000,
+    "axis_7404": 4000000
+  },
+  "closing_balances_paise": {
+    "sbi_4101": 60260000,
+    "hdfc_5202": 60585000,
+    "icici_6303": -8400000,
+    "axis_7404": -1400000,
+    "total_bank_paise": 111045000
+  },
+  "cashflow_paise": {
+    "total_external_income_paise": 122515000,
+    "total_external_expense_paise": 45970000,
+    "total_internal_transfers_excluded_paise": 12000000,
+    "net_cash_movement_paise": 76545000
+  },
+  "fixed_deposits_paise": {
+    "total_principal_paise": 85000000,
+    "fd_1001_quarterly_compound_interest_paise": 3724751,
+    "fd_1002_quarterly_payout_interest_paise": 1800000,
+    "fd_1003_simple_interest_paise": 324110
+  },
+  "investments_paise": {
+    "mutual_fund_value_paise": 18920000,
+    "shares_cost_basis_paise": 6700000
+  },
+  "liabilities_paise": {
+    "home_loan_paise": 120000000,
+    "credit_card_due_paise": 450000,
+    "total_liabilities_paise": 120450000
+  },
+  "consolidated_net_worth_paise": 101215000,
+  "monthly_totals_paise": {
+    "2025-04": {
+      "external_income_paise": 10000000,
+      "external_expense_paise": 3360000,
+      "internal_transfer_paise": 1000000
+    },
+    "2025-05": {
+      "external_income_paise": 10000000,
+      "external_expense_paise": 5860000,
+      "internal_transfer_paise": 1000000
+    },
+    "2025-06": {
+      "external_income_paise": 10570000,
+      "external_expense_paise": 3360000,
+      "internal_transfer_paise": 1000000
+    },
+    "2025-07": {
+      "external_income_paise": 10000000,
+      "external_expense_paise": 3360000,
+      "internal_transfer_paise": 1000000
+    },
+    "2025-08": {
+      "external_income_paise": 10235000,
+      "external_expense_paise": 3510000,
+      "internal_transfer_paise": 1000000
+    },
+    "2025-09": {
+      "external_income_paise": 10570000,
+      "external_expense_paise": 3360000,
+      "internal_transfer_paise": 1000000
+    },
+    "2025-10": {
+      "external_income_paise": 10000000,
+      "external_expense_paise": 3360000,
+      "internal_transfer_paise": 1000000
+    },
+    "2025-11": {
+      "external_income_paise": 10000000,
+      "external_expense_paise": 6360000,
+      "internal_transfer_paise": 1000000
+    },
+    "2025-12": {
+      "external_income_paise": 10570000,
+      "external_expense_paise": 3360000,
+      "internal_transfer_paise": 1000000
+    },
+    "2026-01": {
+      "external_income_paise": 10000000,
+      "external_expense_paise": 3360000,
+      "internal_transfer_paise": 1000000
+    },
+    "2026-02": {
+      "external_income_paise": 10000000,
+      "external_expense_paise": 3360000,
+      "internal_transfer_paise": 1000000
+    },
+    "2026-03": {
+      "external_income_paise": 10570000,
+      "external_expense_paise": 3360000,
+      "internal_transfer_paise": 1000000
+    }
+  }
+}

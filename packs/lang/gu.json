@@ -1,0 +1,32 @@
+{
+  "code": "gu",
+  "display_name": "ગુજરાતી",
+  "strings": {
+    "app_name": "પૈસા સાથી",
+    "privacy_badge": "તમારો ડેટા આ જ ઉપકરણ પર રહે છે",
+    "nav_home": "હોમ",
+    "nav_my_money": "મારા પૈસા",
+    "nav_calendar": "કેલેન્ડર",
+    "nav_reports": "અહેવાલ",
+    "nav_settings": "સેટિંગ્સ",
+    "action_add_documents": "દસ્તાવેજો ઉમેરો",
+    "action_ask": "પૈસા સાથીને પૂછો",
+    "action_lock": "એપ લોક કરો",
+    "action_unlock": "ખોલો",
+    "empty_home_title": "આજે મારા પૈસા",
+    "empty_home_subtitle": "હજુ સુધી કોઈ સ્ટેટમેન્ટ ઉમેર્યું નથી. સ્ટેટમેન્ટ ઉમેર્યા પછી તમારા તાજા નોંધાયેલા આંકડા અહીં દેખાશે.",
+    "empty_money_subtitle": "હજુ સુધી કોઈ ખાતું નોંધાયેલ નથી.",
+    "empty_calendar_subtitle": "હજુ સુધી કોઈ આવનારું રિમાઇન્ડર નથી.",
+    "empty_reports_subtitle": "હજુ સુધી કોઈ અહેવાલ બન્યો નથી.",
+    "settings_language": "ભાષા",
+    "settings_text_size": "અક્ષરોનું કદ",
+    "settings_view_mode": "દેખાવ મોડ",
+    "view_simple": "સરળ મોડ",
+    "view_detailed": "વિગતવાર મોડ",
+    "text_normal": "સામાન્ય",
+    "text_large": "મોટું",
+    "text_extra_large": "ખૂબ મોટું",
+    "lock_title": "પૈસા સાથી લોક છે",
+    "lock_prompt": "આ ઉપકરણ પર તમારા રેકોર્ડ ખોલવા માટે તમારો પિન દાખલ કરો."
+  }
+}

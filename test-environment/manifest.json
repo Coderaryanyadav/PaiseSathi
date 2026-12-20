@@ -1,0 +1,158 @@
+{
+  "schema_version": 1,
+  "synthetic": true,
+  "generated_at": "2026-12-20T19:41:18.292243+00:00",
+  "fixture_count": 30,
+  "files": [
+    {
+      "path": "test-environment/edge-cases/01_valid.pdf",
+      "bytes": 697,
+      "sha256": "4e69e0e9b807fbf8ad19a5786852a3d06ec3b339fdc99ed951e14938698445b4"
+    },
+    {
+      "path": "test-environment/edge-cases/02_scanned_style_no_text.pdf",
+      "bytes": 577,
+      "sha256": "51a0ee51c5aa4f15c753c8689952aa862c8b801ed9f7877cefb6fe012a839470"
+    },
+    {
+      "path": "test-environment/edge-cases/03_multipage.pdf",
+      "bytes": 1299,
+      "sha256": "481d9eb825555578fe84b659eee6bc9168311a1cfc0ecc16de9cd43d9388f9e4"
+    },
+    {
+      "path": "test-environment/edge-cases/04_corrupted.pdf",
+      "bytes": 36,
+      "sha256": "e8f0b20d837b0e0562afa56362fc207c7768806828bb5dbbe3408055362631f8"
+    },
+    {
+      "path": "test-environment/edge-cases/05_empty.pdf",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "test-environment/edge-cases/06_large_bounded.pdf",
+      "bytes": 16613,
+      "sha256": "4880434381a6a5a5c9c8c1444e552cb33fb70f80d7ea1875ce39eb7080727af6"
+    },
+    {
+      "path": "test-environment/edge-cases/07_valid.xlsx",
+      "bytes": 1611,
+      "sha256": "3ef43a3137fad020431ff69f750824d69a96863786d3490b1f0d08671b5d6397"
+    },
+    {
+      "path": "test-environment/edge-cases/08_malformed.xlsx",
+      "bytes": 29,
+      "sha256": "f981b76684e7e88fc6b767911b9b238f55cb7fbfb23f0a1c371d7dad2b5c812f"
+    },
+    {
+      "path": "test-environment/edge-cases/09_unsupported.xyz",
+      "bytes": 25,
+      "sha256": "6b293ad356dda272e37de60954ed37f604f25e29cc7116fddddf6c911b698227"
+    },
+    {
+      "path": "test-environment/edge-cases/10_unusual_dates.csv",
+      "bytes": 75,
+      "sha256": "3a30f623b1254dfdacecbe7a9c71f2099dec3062e76aee198884e96e81d8860a"
+    },
+    {
+      "path": "test-environment/edge-cases/11_missing_values.csv",
+      "bytes": 71,
+      "sha256": "23463de565a58285e89c35ac7af3423c04ed9eaad75664617dd5e35cae1a26c6"
+    },
+    {
+      "path": "test-environment/edge-cases/12_duplicate_rows.csv",
+      "bytes": 104,
+      "sha256": "a632dce7e81b07d7a867d54fffa2772be7e885dd69a832d36e4364bd4221b3e0"
+    },
+    {
+      "path": "test-environment/edge-cases/13_negative_amounts.csv",
+      "bytes": 63,
+      "sha256": "8c6f53011b756acf5eedf3b78a7e5c513ab622c85a897154226ffeb09e2bedc4"
+    },
+    {
+      "path": "test-environment/edge-cases/14_inconsistent_balance.csv",
+      "bytes": 112,
+      "sha256": "fdca8a3e01eb999a2b0187b75965ea20186886aa7d8333bbddf96efc8853b2fe"
+    },
+    {
+      "path": "test-environment/edge-cases/15_bad_encoding.csv",
+      "bytes": 16,
+      "sha256": "fb2d534834a8c405a6e2d8ebbcbc8acd65a2baca590ff08a5db39948dc2f45a0"
+    },
+    {
+      "path": "test-environment/edge-cases/16_reordered_columns.csv",
+      "bytes": 75,
+      "sha256": "eee29386e1dad84a4a5fb49cb95c91faea1023951bbd9d4720ca25149d9af2bb"
+    },
+    {
+      "path": "test-environment/edge-cases/17_ambiguous_drcr.csv",
+      "bytes": 75,
+      "sha256": "4306642edfbfda24ed3920cc19771ec176e08eaf003237c7d072c4dadd1de618"
+    },
+    {
+      "path": "test-environment/edge-cases/18_bounded_zip_check.xlsx",
+      "bytes": 477,
+      "sha256": "b869a8fb0661afe66dc2d25d74c384bee59dc238f2fb4e58d8714d20be2301c6"
+    },
+    {
+      "path": "test-environment/expected-results.json",
+      "bytes": 3070,
+      "sha256": "385ad687d8e59ebb085604fa690f5d55e4ef9fd7d184649fc8c0c9c081636c2e"
+    },
+    {
+      "path": "test-environment/families/family_demo_001/bank_statements/axis_savings_7404_fy2025_26.csv",
+      "bytes": 941,
+      "sha256": "99e3af2de48576ac56c32714294891064e9d1a09081dae0fda35ab1e0262ceb8"
+    },
+    {
+      "path": "test-environment/families/family_demo_001/bank_statements/hdfc_savings_5202_fy2025_26.xlsx",
+      "bytes": 3812,
+      "sha256": "c314b401ba20f97f7445c5d7280a001dbbfc132e0fdcb619023fa2a872a71199"
+    },
+    {
+      "path": "test-environment/families/family_demo_001/bank_statements/icici_savings_6303_fy2025_26.csv",
+      "bytes": 980,
+      "sha256": "468419ccaa362a86a1c354c3e94b68dc57a04e181da565b17a5f7f8a190c7138"
+    },
+    {
+      "path": "test-environment/families/family_demo_001/bank_statements/sbi_savings_4101_fy2025_26.csv",
+      "bytes": 6331,
+      "sha256": "dddfc716bd05d09bda81c112616e98080c2c9f99132b0e14acbafff333d13300"
+    },
+    {
+      "path": "test-environment/families/family_demo_001/bank_statements/sbi_savings_4101_fy2025_26.pdf",
+      "bytes": 12444,
+      "sha256": "1f0d83cc5313a96b577fef5a586ab2bffbd713a6a6bde35db4224bd07f9e5558"
+    },
+    {
+      "path": "test-environment/families/family_demo_001/family_profile.json",
+      "bytes": 429,
+      "sha256": "904babb3d5debfad09bd81afecf6430f433cea67103a8cb82d78fa27133e56ea"
+    },
+    {
+      "path": "test-environment/families/family_demo_001/fixed_deposits/hdfc_fd_receipt_1002.pdf",
+      "bytes": 905,
+      "sha256": "52956b978c9d68573bb3fbf67ff9a821809f412f54a883557cb00cfc30f3789f"
+    },
+    {
+      "path": "test-environment/families/family_demo_001/fixed_deposits/sbi_fd_receipt_1001.pdf",
+      "bytes": 924,
+      "sha256": "d5b14e0109215549f8a72b8935c697fbfebf0ef868fa7ca14eb7b00841b96b69"
+    },
+    {
+      "path": "test-environment/families/family_demo_001/interest_certs/sbi_interest_cert_fy2025_26.pdf",
+      "bytes": 779,
+      "sha256": "4f4fe6c43a999004b918b61d76131051d588240f1e405eaea0f17fa73bef68fd"
+    },
+    {
+      "path": "test-environment/families/family_demo_001/mutual_funds/cams_cas_fy2025_26.csv",
+      "bytes": 307,
+      "sha256": "4f51cd40ce98cb465e948f1581916cd6410155810f832a834efb12811b14bd64"
+    },
+    {
+      "path": "test-environment/families/family_demo_001/shares/zerodha_tradebook_fy2025_26.csv",
+      "bytes": 224,
+      "sha256": "db759971a3bf6793b379a0f868f15591fe86bba3141b03948f570d1bba10e0ab"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+[package]
+name = "ps-mobile-bridge"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[lib]
+crate-type = ["cdylib", "staticlib", "rlib"]
+
+[dependencies]
+chrono = { workspace = true }
+ps-calc = { path = "../ps-calc" }
+ps-domain = { path = "../ps-domain" }
+ps-family = { path = "../ps-family" }
+ps-security = { path = "../ps-security" }
+serde = { workspace = true }
+serde_json = { workspace = true }
+thiserror = { workspace = true }
